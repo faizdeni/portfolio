@@ -19,12 +19,6 @@ export const experiences = [
   },
   {
     id: 4,
-    title: "Front Service Crew",
-    company: "The Humble Food Company Cafe",
-    duration: "(January 2022 - September 2022)"
-  },
-  {
-    id: 5,
     title: "Intern - Network Rollout & Operation Division",
     company: "Telekom Malaysia Berhad (TM)",
     duration: "(July 2021 - December 2021)"
